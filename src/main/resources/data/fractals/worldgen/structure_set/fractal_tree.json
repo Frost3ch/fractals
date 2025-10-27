@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "fractals:fractal_tree",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+
+    "salt": 1224466880,
+
+    "spacing": 6,
+
+    "separation": 4
+
+  }
+}

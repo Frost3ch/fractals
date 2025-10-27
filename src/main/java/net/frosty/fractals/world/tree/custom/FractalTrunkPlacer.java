@@ -78,13 +78,13 @@ public class FractalTrunkPlacer extends TrunkPlacer {
         HashSet<BlockPos> toLeaf = context[1];
 
         // Iterate until the trunk height limit and place two blocks using the getAndSetState method from TrunkPlacer
-        for (BlockPos bp: toEdit) {
-            this.getAndSetState(world, replacer, random, bp, config);
-        }
-
-        for (BlockPos bp: toLeaf) {
-            this.getAndSetState(world, replacer, random, bp, leafConfig);
-        }
+//        for (BlockPos bp: toEdit) {
+//            this.getAndSetState(world, replacer, random, bp, config);
+//        }
+//
+//        for (BlockPos bp: toLeaf) {
+//            this.getAndSetState(world, replacer, random, bp, leafConfig);
+//        }
 
         // We create two TreeNodes - one for the first trunk, and the other for the second
         // Put the highest block in the trunk as the center position for the FoliagePlacer to use

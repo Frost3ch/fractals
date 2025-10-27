@@ -7,9 +7,9 @@ import net.frosty.fractals.block.ModBlocks;
 import net.frosty.fractals.commands.commandCentre;
 import net.frosty.fractals.item.ModItems;
 import net.frosty.fractals.mixin.TrunkPlacerTypeInvoker;
+import net.frosty.fractals.world.structures.ModStructures;
 import net.frosty.fractals.world.tree.custom.FractalTrunkPlacer;
 import net.frosty.fractals.world.gen.ModWorldGeneration;
-import net.minecraft.world.gen.trunk.StraightTrunkPlacer;
 import net.minecraft.world.gen.trunk.TrunkPlacerType;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -24,6 +24,7 @@ public class Fractals implements ModInitializer {
 		ModItems.registerModItems();
 		ModBlocks.registerModBlocks();
 		ModWorldGeneration.generateModWorldGen();
+		ModStructures.registerStructureTypes();
 
 
 		CommandRegistrationCallback.EVENT.register(commandCentre::register);
